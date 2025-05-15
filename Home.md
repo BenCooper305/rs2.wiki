@@ -5,7 +5,7 @@ Created and Opperated by: Mila Burnham, Benjamin Cooper, and Elliot Butterfield-
 # **Project Overview:**
 The Selfie Drawing Robot is an autonomous system designed to convert facial images into stylised sketches using a UR3 robot. Its primary purpose is to capture a person’s selfie, extract meaningful facial features, and reproduce them as a drawing through robotic arm control.
 
-# ** Key Features / Subsystems**
+# **Key Features / Subsystems**
 1. Image Processing Subsystem
 
 * Uses OpenCV and Dlib for face and facial feature detection.
